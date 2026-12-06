@@ -17,8 +17,13 @@ Get the newest version from the
 - **macOS:** `Brain-<version>.dmg` for Apple Silicon and Intel. Until the app is
   notarized, macOS blocks the first launch: open **System Settings → Privacy &
   Security** and choose **Open Anyway**.
+- **Android (test build):** `Brain-<version>-android.apk` for 64-bit phones on
+  Android 7 or newer, on the
+  [releases page](https://github.com/naveenkarasu/brain-releases/releases) (marked
+  pre-release). Open it on your phone; Android asks you to allow installs from
+  your browser or file app the first time.
 
-The desktop app checks here for updates. The phone apps will be published on
+The desktop app checks here for updates. The phone apps will later be published on
 the App Store and Google Play.
 
 ## More
